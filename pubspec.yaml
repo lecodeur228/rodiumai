@@ -1,0 +1,21 @@
+name: rodiumai
+description: >
+  Official Dart/Flutter SDK for the RodiumAI API.
+  Access GPT, Claude, Gemini, DeepSeek and more — pay with Mobile Money via RODI credits.
+version: 0.1.0
+homepage: https://www.rodiumai.io/docs
+repository: https://github.com/techpastor/rodiumai-dart
+issue_tracker: https://github.com/techpastor/rodiumai-dart/issues
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  dio: ^5.7.0
+  meta: ^1.9.0
+
+dev_dependencies:
+  test: ^1.24.0
+  mockito: ^5.4.4
+  build_runner: ^2.4.0
+  lints: ^3.0.0

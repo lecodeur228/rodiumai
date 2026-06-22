@@ -1,0 +1,16 @@
+include: package:lints/recommended.yaml
+
+analyzer:
+  errors:
+    missing_required_param: error
+    missing_return: error
+
+linter:
+  rules:
+    - prefer_single_quotes
+    - require_trailing_commas
+    - avoid_print
+    - always_use_package_imports
+    - prefer_const_constructors
+    - prefer_final_fields
+    - use_super_parameters
